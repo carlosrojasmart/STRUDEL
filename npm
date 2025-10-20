@@ -1,0 +1,4 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+       39       1      39      22444  ?         197609 21:11:23 /usr/bin/mintty
+      141      40     141      18408  pty0      197609 21:14:48 /usr/bin/PS
+       40      39      40      33620  pty0      197609 21:11:23 /usr/bin/bash

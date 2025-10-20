@@ -7,7 +7,7 @@ import './files.mjs';
 //const { BASE_URL } = import.meta.env;
 
 // for supporting local samples
-const BASE_URL = 'http://localhost:5432/';
+const BASE_URL = '/';
 const baseNoTrailing = BASE_URL.endsWith('/') ? BASE_URL.slice(0, -1) : BASE_URL;
 
 export async function prebake() {

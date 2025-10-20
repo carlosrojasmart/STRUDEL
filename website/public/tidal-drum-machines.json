@@ -1,6 +1,10 @@
 {
+  "_base": "http://localhost:5432/tidal-drum-machines/machines/",
   "AJKPercusyn_bd": ["AJKPercusyn/ajkpercusyn-bd/Bassdrum.wav"],
-  "AJKPercusyn_cb": ["AJKPercusyn/ajkpercusyn-cb/Cowbell.wav", "AJKPercusyn/ajkpercusyn-cb/Snarepop.wav"],
+  "AJKPercusyn_cb": [
+    "AJKPercusyn/ajkpercusyn-cb/Cowbell.wav",
+    "AJKPercusyn/ajkpercusyn-cb/Snarepop.wav"
+  ],
   "AJKPercusyn_ht": ["AJKPercusyn/ajkpercusyn-ht/Tom.wav"],
   "AJKPercusyn_sd": ["AJKPercusyn/ajkpercusyn-sd/Noise.wav"],
   "AkaiLinn_bd": ["AkaiLinn/akailinn-bd/Bassdrum.wav"],
@@ -16,13 +20,19 @@
   "AkaiLinn_sd": ["AkaiLinn/akailinn-sd/SD.wav"],
   "AkaiLinn_sh": ["AkaiLinn/akailinn-sh/Shuffle.wav"],
   "AkaiLinn_tb": ["AkaiLinn/akailinn-tb/Tambourin.wav"],
-  "AkaiMPC60_bd": ["AkaiMPC60/akaimpc60-bd/0 Bassdrum.wav", "AkaiMPC60/akaimpc60-bd/Bassdrum Gated.wav"],
+  "AkaiMPC60_bd": [
+    "AkaiMPC60/akaimpc60-bd/0 Bassdrum.wav",
+    "AkaiMPC60/akaimpc60-bd/Bassdrum Gated.wav"
+  ],
   "AkaiMPC60_cp": ["AkaiMPC60/akaimpc60-cp/Clap.wav"],
   "AkaiMPC60_cr": ["AkaiMPC60/akaimpc60-cr/Crash.wav"],
   "AkaiMPC60_hh": ["AkaiMPC60/akaimpc60-hh/Closed Hat.wav"],
   "AkaiMPC60_ht": ["AkaiMPC60/akaimpc60-ht/Tom H.wav"],
   "AkaiMPC60_lt": ["AkaiMPC60/akaimpc60-lt/Tom L.wav"],
-  "AkaiMPC60_misc": ["AkaiMPC60/akaimpc60-misc/Bass.wav", "AkaiMPC60/akaimpc60-misc/Electric Piano.wav"],
+  "AkaiMPC60_misc": [
+    "AkaiMPC60/akaimpc60-misc/Bass.wav",
+    "AkaiMPC60/akaimpc60-misc/Electric Piano.wav"
+  ],
   "AkaiMPC60_mt": ["AkaiMPC60/akaimpc60-mt/Tom M.wav"],
   "AkaiMPC60_oh": ["AkaiMPC60/akaimpc60-oh/Open Hat.wav"],
   "AkaiMPC60_perc": [
@@ -58,16 +68,25 @@
     "AkaiXR10/akaixr10-cr/Crash-02.wav",
     "AkaiXR10/akaixr10-cr/Crash-03.wav"
   ],
-  "AkaiXR10_hh": ["AkaiXR10/akaixr10-hh/Hat Closed.wav", "AkaiXR10/akaixr10-hh/Hat Middle.wav"],
+  "AkaiXR10_hh": [
+    "AkaiXR10/akaixr10-hh/Hat Closed.wav",
+    "AkaiXR10/akaixr10-hh/Hat Middle.wav"
+  ],
   "AkaiXR10_ht": ["AkaiXR10/akaixr10-ht/Tom H-02.wav"],
-  "AkaiXR10_lt": ["AkaiXR10/akaixr10-lt/Tom L-01.wav", "AkaiXR10/akaixr10-lt/Tom L-02.wav"],
+  "AkaiXR10_lt": [
+    "AkaiXR10/akaixr10-lt/Tom L-01.wav",
+    "AkaiXR10/akaixr10-lt/Tom L-02.wav"
+  ],
   "AkaiXR10_misc": [
     "AkaiXR10/akaixr10-misc/Hit.wav",
     "AkaiXR10/akaixr10-misc/Slap Bass.wav",
     "AkaiXR10/akaixr10-misc/Square Kick-01.wav",
     "AkaiXR10/akaixr10-misc/Square Kick-02.wav"
   ],
-  "AkaiXR10_mt": ["AkaiXR10/akaixr10-mt/Tom M-01.wav", "AkaiXR10/akaixr10-mt/Tom M-02.wav"],
+  "AkaiXR10_mt": [
+    "AkaiXR10/akaixr10-mt/Tom M-01.wav",
+    "AkaiXR10/akaixr10-mt/Tom M-02.wav"
+  ],
   "AkaiXR10_oh": ["AkaiXR10/akaixr10-oh/Hat Open.wav"],
   "AkaiXR10_perc": [
     "AkaiXR10/akaixr10-perc/Agogo.wav",
@@ -87,7 +106,10 @@
     "AkaiXR10/akaixr10-perc/Whistle.wav"
   ],
   "AkaiXR10_rd": ["AkaiXR10/akaixr10-rd/Ride.wav"],
-  "AkaiXR10_rim": ["AkaiXR10/akaixr10-rim/Rim Shot-01.wav", "AkaiXR10/akaixr10-rim/Rim Shot-02.wav"],
+  "AkaiXR10_rim": [
+    "AkaiXR10/akaixr10-rim/Rim Shot-01.wav",
+    "AkaiXR10/akaixr10-rim/Rim Shot-02.wav"
+  ],
   "AkaiXR10_sd": [
     "AkaiXR10/akaixr10-sd/Snaredrum-01.wav",
     "AkaiXR10/akaixr10-sd/Snaredrum-02.wav",
@@ -142,7 +164,10 @@
   ],
   "AlesisSR16_cb": ["AlesisSR16/alesissr16-cb/Cowbell.wav"],
   "AlesisSR16_cp": ["AlesisSR16/alesissr16-cp/Clap.wav"],
-  "AlesisSR16_cr": ["AlesisSR16/alesissr16-cr/Crash-01.wav", "AlesisSR16/alesissr16-cr/Crash-02.wav"],
+  "AlesisSR16_cr": [
+    "AlesisSR16/alesissr16-cr/Crash-01.wav",
+    "AlesisSR16/alesissr16-cr/Crash-02.wav"
+  ],
   "AlesisSR16_hh": [
     "AlesisSR16/alesissr16-hh/Hat Closed-01.wav",
     "AlesisSR16/alesissr16-hh/Hat Closed-02.wav",
@@ -208,8 +233,14 @@
   "BossDR220_perc": ["BossDR220/bossdr220-perc/Clave.wav"],
   "BossDR220_rd": ["BossDR220/bossdr220-rd/Ride.wav"],
   "BossDR220_sd": ["BossDR220/bossdr220-sd/Snaredrum.wav"],
-  "BossDR55_bd": ["BossDR55/bossdr55-bd/Bassdrum-01.wav", "BossDR55/bossdr55-bd/Bassdrum-02.wav"],
-  "BossDR55_hh": ["BossDR55/bossdr55-hh/Hihat1.wav", "BossDR55/bossdr55-hh/Hihat2.wav"],
+  "BossDR55_bd": [
+    "BossDR55/bossdr55-bd/Bassdrum-01.wav",
+    "BossDR55/bossdr55-bd/Bassdrum-02.wav"
+  ],
+  "BossDR55_hh": [
+    "BossDR55/bossdr55-hh/Hihat1.wav",
+    "BossDR55/bossdr55-hh/Hihat2.wav"
+  ],
   "BossDR55_rim": ["BossDR55/bossdr55-rim/Rimshot.wav"],
   "BossDR55_sd": [
     "BossDR55/bossdr55-sd/Snaredrum-01.wav",
@@ -228,10 +259,16 @@
     "BossDR550/bossdr550-bd/Bassdrum-04.wav",
     "BossDR550/bossdr550-bd/Bassdrum-05.wav"
   ],
-  "BossDR550_cb": ["BossDR550/bossdr550-cb/Cowbell-01.wav", "BossDR550/bossdr550-cb/Cowbell-02.wav"],
+  "BossDR550_cb": [
+    "BossDR550/bossdr550-cb/Cowbell-01.wav",
+    "BossDR550/bossdr550-cb/Cowbell-02.wav"
+  ],
   "BossDR550_cp": ["BossDR550/bossdr550-cp/Clap.wav"],
   "BossDR550_cr": ["BossDR550/bossdr550-cr/Crash.wav"],
-  "BossDR550_hh": ["BossDR550/bossdr550-hh/Hat Closed-01.wav", "BossDR550/bossdr550-hh/Hat Closed-02.wav"],
+  "BossDR550_hh": [
+    "BossDR550/bossdr550-hh/Hat Closed-01.wav",
+    "BossDR550/bossdr550-hh/Hat Closed-02.wav"
+  ],
   "BossDR550_ht": [
     "BossDR550/bossdr550-ht/Tom H-01.wav",
     "BossDR550/bossdr550-ht/Tom H-02.wav",
@@ -247,8 +284,14 @@
     "BossDR550/bossdr550-misc/Srcatch-01.wav",
     "BossDR550/bossdr550-misc/Srcatch-02.wav"
   ],
-  "BossDR550_mt": ["BossDR550/bossdr550-mt/Tom M-01.wav", "BossDR550/bossdr550-mt/Tom M-02.wav"],
-  "BossDR550_oh": ["BossDR550/bossdr550-oh/Hat Open-01.wav", "BossDR550/bossdr550-oh/Hat Open-02.wav"],
+  "BossDR550_mt": [
+    "BossDR550/bossdr550-mt/Tom M-01.wav",
+    "BossDR550/bossdr550-mt/Tom M-02.wav"
+  ],
+  "BossDR550_oh": [
+    "BossDR550/bossdr550-oh/Hat Open-01.wav",
+    "BossDR550/bossdr550-oh/Hat Open-02.wav"
+  ],
   "BossDR550_perc": [
     "BossDR550/bossdr550-perc/Agogo H.wav",
     "BossDR550/bossdr550-perc/Agogo L.wav",
@@ -262,7 +305,10 @@
     "BossDR550/bossdr550-perc/Timbale L.wav",
     "BossDR550/bossdr550-perc/Whistle.wav"
   ],
-  "BossDR550_rd": ["BossDR550/bossdr550-rd/Ride-01.wav", "BossDR550/bossdr550-rd/Ride-02.wav"],
+  "BossDR550_rd": [
+    "BossDR550/bossdr550-rd/Ride-01.wav",
+    "BossDR550/bossdr550-rd/Ride-02.wav"
+  ],
   "BossDR550_rim": ["BossDR550/bossdr550-rim/Rim Shot.wav"],
   "BossDR550_sd": [
     "BossDR550/bossdr550-sd/Snaredrum-01.wav",
@@ -272,7 +318,10 @@
     "BossDR550/bossdr550-sd/Snaredrum-05.wav",
     "BossDR550/bossdr550-sd/Snaredrum-06.wav"
   ],
-  "BossDR550_sh": ["BossDR550/bossdr550-sh/Cabasa-01.wav", "BossDR550/bossdr550-sh/Cabasa-02.wav"],
+  "BossDR550_sh": [
+    "BossDR550/bossdr550-sh/Cabasa-01.wav",
+    "BossDR550/bossdr550-sh/Cabasa-02.wav"
+  ],
   "BossDR550_tb": ["BossDR550/bossdr550-tb/Tambourine.wav"],
   "CasioRZ1_bd": ["CasioRZ1/casiorz1-bd/Bassdrum.wav"],
   "CasioRZ1_cb": ["CasioRZ1/casiorz1-cb/Cowbell.wav"],
@@ -282,7 +331,10 @@
   "CasioRZ1_ht": ["CasioRZ1/casiorz1-ht/Tom H.wav"],
   "CasioRZ1_lt": ["CasioRZ1/casiorz1-lt/Tom L.wav"],
   "CasioRZ1_mt": ["CasioRZ1/casiorz1-mt/Tom M.wav"],
-  "CasioRZ1_rd": ["CasioRZ1/casiorz1-rd/Hat Open.wav", "CasioRZ1/casiorz1-rd/Ride.wav"],
+  "CasioRZ1_rd": [
+    "CasioRZ1/casiorz1-rd/Hat Open.wav",
+    "CasioRZ1/casiorz1-rd/Ride.wav"
+  ],
   "CasioRZ1_rim": ["CasioRZ1/casiorz1-rim/Rim Shot.wav"],
   "CasioRZ1_sd": ["CasioRZ1/casiorz1-sd/0Snaredrum.wav"],
   "CasioSK1_bd": ["CasioSK1/casiosk1-bd/Bassdrum.wav"],
@@ -314,9 +366,15 @@
   "EmuDrumulator_perc": ["EmuDrumulator/emudrumulator-perc/Claves.wav"],
   "EmuDrumulator_rim": ["EmuDrumulator/emudrumulator-rim/Rim Shot.wav"],
   "EmuDrumulator_sd": ["EmuDrumulator/emudrumulator-sd/0Snaredrum.wav"],
-  "EmuModular_bd": ["EmuModular/emumodular-bd/Bassdrum-01.wav", "EmuModular/emumodular-bd/Bassdrum-02.wav"],
+  "EmuModular_bd": [
+    "EmuModular/emumodular-bd/Bassdrum-01.wav",
+    "EmuModular/emumodular-bd/Bassdrum-02.wav"
+  ],
   "EmuModular_misc": ["EmuModular/emumodular-misc/EmuPong.wav"],
-  "EmuModular_perc": ["EmuModular/emumodular-perc/Flick-02.wav", "EmuModular/emumodular-perc/Flick01.wav"],
+  "EmuModular_perc": [
+    "EmuModular/emumodular-perc/Flick-02.wav",
+    "EmuModular/emumodular-perc/Flick01.wav"
+  ],
   "EmuSP12_bd": [
     "EmuSP12/emusp12-bd/Bassdrum-01.wav",
     "EmuSP12/emusp12-bd/Bassdrum-02.wav",
@@ -336,7 +394,10 @@
   "EmuSP12_cb": ["EmuSP12/emusp12-cb/Cowbell.wav"],
   "EmuSP12_cp": ["EmuSP12/emusp12-cp/Clap.wav"],
   "EmuSP12_cr": ["EmuSP12/emusp12-cr/Crash.wav"],
-  "EmuSP12_hh": ["EmuSP12/emusp12-hh/Hat Closed-01.wav", "EmuSP12/emusp12-hh/Hat Closed-02.wav"],
+  "EmuSP12_hh": [
+    "EmuSP12/emusp12-hh/Hat Closed-01.wav",
+    "EmuSP12/emusp12-hh/Hat Closed-02.wav"
+  ],
   "EmuSP12_ht": [
     "EmuSP12/emusp12-ht/Tom H-01.wav",
     "EmuSP12/emusp12-ht/Tom H-02.wav",
@@ -371,7 +432,10 @@
   "EmuSP12_oh": ["EmuSP12/emusp12-oh/Hhopen1.wav"],
   "EmuSP12_perc": ["EmuSP12/emusp12-perc/Blow1.wav"],
   "EmuSP12_rd": ["EmuSP12/emusp12-rd/Ride.wav"],
-  "EmuSP12_rim": ["EmuSP12/emusp12-rim/zRim Shot-01.wav", "EmuSP12/emusp12-rim/zRim Shot-02.wav"],
+  "EmuSP12_rim": [
+    "EmuSP12/emusp12-rim/zRim Shot-01.wav",
+    "EmuSP12/emusp12-rim/zRim Shot-02.wav"
+  ],
   "EmuSP12_sd": [
     "EmuSP12/emusp12-sd/Snaredrum-01.wav",
     "EmuSP12/emusp12-sd/Snaredrum-02.wav",
@@ -399,8 +463,14 @@
   "KorgDDM110_cp": ["KorgDDM110/korgddm110-cp/Clap.wav"],
   "KorgDDM110_cr": ["KorgDDM110/korgddm110-cr/Crash.wav"],
   "KorgDDM110_hh": ["KorgDDM110/korgddm110-hh/Hat Closed.wav"],
-  "KorgDDM110_ht": ["KorgDDM110/korgddm110-ht/Tom H.wav", "KorgDDM110/korgddm110-ht/Tom-01.wav"],
-  "KorgDDM110_lt": ["KorgDDM110/korgddm110-lt/Tom L.wav", "KorgDDM110/korgddm110-lt/Tom-02.wav"],
+  "KorgDDM110_ht": [
+    "KorgDDM110/korgddm110-ht/Tom H.wav",
+    "KorgDDM110/korgddm110-ht/Tom-01.wav"
+  ],
+  "KorgDDM110_lt": [
+    "KorgDDM110/korgddm110-lt/Tom L.wav",
+    "KorgDDM110/korgddm110-lt/Tom-02.wav"
+  ],
   "KorgDDM110_oh": ["KorgDDM110/korgddm110-oh/Hat Open.wav"],
   "KorgDDM110_rim": ["KorgDDM110/korgddm110-rim/Rim Shot.wav"],
   "KorgDDM110_sd": ["KorgDDM110/korgddm110-sd/0Snaredrum.wav"],
@@ -415,19 +485,28 @@
   "KorgKR55_hh": ["KorgKR55/korgkr55-hh/Hat Closed.wav"],
   "KorgKR55_ht": ["KorgKR55/korgkr55-ht/Tom.wav"],
   "KorgKR55_oh": ["KorgKR55/korgkr55-oh/Hat Open.wav"],
-  "KorgKR55_perc": ["KorgKR55/korgkr55-perc/Claves.wav", "KorgKR55/korgkr55-perc/Conga.wav"],
+  "KorgKR55_perc": [
+    "KorgKR55/korgkr55-perc/Claves.wav",
+    "KorgKR55/korgkr55-perc/Conga.wav"
+  ],
   "KorgKR55_rim": ["KorgKR55/korgkr55-rim/Rim Shot.wav"],
   "KorgKR55_sd": ["KorgKR55/korgkr55-sd/0Snaredrum.wav"],
   "KorgKRZ_bd": ["KorgKRZ/korgkrz-bd/Bassdrum.wav"],
   "KorgKRZ_cr": ["KorgKRZ/korgkrz-cr/Crash.wav"],
-  "KorgKRZ_fx": ["KorgKRZ/korgkrz-fx/FX-01.wav", "KorgKRZ/korgkrz-fx/FX-02.wav"],
+  "KorgKRZ_fx": [
+    "KorgKRZ/korgkrz-fx/FX-01.wav",
+    "KorgKRZ/korgkrz-fx/FX-02.wav"
+  ],
   "KorgKRZ_hh": ["KorgKRZ/korgkrz-hh/Hat Closed.wav"],
   "KorgKRZ_ht": ["KorgKRZ/korgkrz-ht/Tom-02.wav"],
   "KorgKRZ_lt": ["KorgKRZ/korgkrz-lt/Tom-01.wav"],
   "KorgKRZ_misc": ["KorgKRZ/korgkrz-misc/Bell.wav"],
   "KorgKRZ_oh": ["KorgKRZ/korgkrz-oh/Hat Open.wav"],
   "KorgKRZ_rd": ["KorgKRZ/korgkrz-rd/Ride.wav"],
-  "KorgKRZ_sd": ["KorgKRZ/korgkrz-sd/Snaredrum-01.wav", "KorgKRZ/korgkrz-sd/Snaredrum-02.wav"],
+  "KorgKRZ_sd": [
+    "KorgKRZ/korgkrz-sd/Snaredrum-01.wav",
+    "KorgKRZ/korgkrz-sd/Snaredrum-02.wav"
+  ],
   "KorgM1_bd": [
     "KorgM1/korgm1-bd/Bassdrum-01.wav",
     "KorgM1/korgm1-bd/Bassdrum-02.wav",
@@ -436,7 +515,10 @@
   "KorgM1_cb": ["KorgM1/korgm1-cb/Cowbel.wav"],
   "KorgM1_cp": ["KorgM1/korgm1-cp/Clap.wav"],
   "KorgM1_cr": ["KorgM1/korgm1-cr/Crash.wav"],
-  "KorgM1_hh": ["KorgM1/korgm1-hh/Hat Closed-01.wav", "KorgM1/korgm1-hh/Hat Closed-02.wav"],
+  "KorgM1_hh": [
+    "KorgM1/korgm1-hh/Hat Closed-01.wav",
+    "KorgM1/korgm1-hh/Hat Closed-02.wav"
+  ],
   "KorgM1_ht": ["KorgM1/korgm1-ht/Tom-02.wav", "KorgM1/korgm1-ht/Tom-03.wav"],
   "KorgM1_misc": [
     "KorgM1/korgm1-misc/Belrng.wav",
@@ -457,7 +539,10 @@
     "KorgM1/korgm1-misc/Windbells.wav"
   ],
   "KorgM1_mt": ["KorgM1/korgm1-mt/Tom-01.wav"],
-  "KorgM1_oh": ["KorgM1/korgm1-oh/Hat Open-01.wav", "KorgM1/korgm1-oh/Hat Open-02.wav"],
+  "KorgM1_oh": [
+    "KorgM1/korgm1-oh/Hat Open-01.wav",
+    "KorgM1/korgm1-oh/Hat Open-02.wav"
+  ],
   "KorgM1_perc": [
     "KorgM1/korgm1-perc/Conga-01.wav",
     "KorgM1/korgm1-perc/Conga-02.wav",
@@ -533,14 +618,20 @@
     "KorgT3/korgt3-bd/Bassdrum-05.wav"
   ],
   "KorgT3_cp": ["KorgT3/korgt3-cp/Clap.wav"],
-  "KorgT3_hh": ["KorgT3/korgt3-hh/Hat Closed-01.wav", "KorgT3/korgt3-hh/Hat Closed-02.wav"],
+  "KorgT3_hh": [
+    "KorgT3/korgt3-hh/Hat Closed-01.wav",
+    "KorgT3/korgt3-hh/Hat Closed-02.wav"
+  ],
   "KorgT3_misc": [
     "KorgT3/korgt3-misc/Bell-02.wav",
     "KorgT3/korgt3-misc/Bell01.wav",
     "KorgT3/korgt3-misc/Click.wav",
     "KorgT3/korgt3-misc/Tubular Bell.wav"
   ],
-  "KorgT3_oh": ["KorgT3/korgt3-oh/Hat Open-01.wav", "KorgT3/korgt3-oh/Hat Open-02.wav"],
+  "KorgT3_oh": [
+    "KorgT3/korgt3-oh/Hat Open-01.wav",
+    "KorgT3/korgt3-oh/Hat Open-02.wav"
+  ],
   "KorgT3_perc": [
     "KorgT3/korgt3-perc/Blocks.wav",
     "KorgT3/korgt3-perc/Conga.wav",
@@ -555,13 +646,29 @@
     "KorgT3/korgt3-sd/Snaredrum-04.wav",
     "KorgT3/korgt3-sd/Snaredrum-05.wav"
   ],
-  "KorgT3_sh": ["KorgT3/korgt3-sh/Shaker-01.wav", "KorgT3/korgt3-sh/Shaker-02.wav", "KorgT3/korgt3-sh/zCabasa.wav"],
+  "KorgT3_sh": [
+    "KorgT3/korgt3-sh/Shaker-01.wav",
+    "KorgT3/korgt3-sh/Shaker-02.wav",
+    "KorgT3/korgt3-sh/zCabasa.wav"
+  ],
   "Linn9000_bd": ["Linn9000/linn9000-bd/BAssdrum.wav"],
-  "Linn9000_cb": ["Linn9000/linn9000-cb/Cowbell-01.wav", "Linn9000/linn9000-cb/Cowbell-02.wav"],
-  "Linn9000_cr": ["Linn9000/linn9000-cr/Crash-01.wav", "Linn9000/linn9000-cr/Crash-02.wav"],
+  "Linn9000_cb": [
+    "Linn9000/linn9000-cb/Cowbell-01.wav",
+    "Linn9000/linn9000-cb/Cowbell-02.wav"
+  ],
+  "Linn9000_cr": [
+    "Linn9000/linn9000-cr/Crash-01.wav",
+    "Linn9000/linn9000-cr/Crash-02.wav"
+  ],
   "Linn9000_hh": ["Linn9000/linn9000-hh/Hat Closed.wav"],
-  "Linn9000_ht": ["Linn9000/linn9000-ht/Tom-01.wav", "Linn9000/linn9000-ht/Tom-02.wav"],
-  "Linn9000_lt": ["Linn9000/linn9000-lt/Tom-04.wav", "Linn9000/linn9000-lt/Tom-05.wav"],
+  "Linn9000_ht": [
+    "Linn9000/linn9000-ht/Tom-01.wav",
+    "Linn9000/linn9000-ht/Tom-02.wav"
+  ],
+  "Linn9000_lt": [
+    "Linn9000/linn9000-lt/Tom-04.wav",
+    "Linn9000/linn9000-lt/Tom-05.wav"
+  ],
   "Linn9000_mt": ["Linn9000/linn9000-mt/Tom-03.wav"],
   "Linn9000_oh": ["Linn9000/linn9000-oh/Hat Open.wav"],
   "Linn9000_perc": [
@@ -569,7 +676,10 @@
     "Linn9000/linn9000-perc/Conga L.wav",
     "Linn9000/linn9000-perc/Conga M.wav"
   ],
-  "Linn9000_rd": ["Linn9000/linn9000-rd/Crash-03.wav", "Linn9000/linn9000-rd/Ping.wav"],
+  "Linn9000_rd": [
+    "Linn9000/linn9000-rd/Crash-03.wav",
+    "Linn9000/linn9000-rd/Ping.wav"
+  ],
   "Linn9000_rim": ["Linn9000/linn9000-rim/Rim Shot.wav"],
   "Linn9000_sd": ["Linn9000/linn9000-sd/0Snaredrum.wav"],
   "Linn9000_tb": ["Linn9000/linn9000-tb/Tambourine.wav"],
@@ -582,8 +692,14 @@
     "LinnDrum/linndrum-hh/Hat Closed-02.wav",
     "LinnDrum/linndrum-hh/Hat Closed-03.wav"
   ],
-  "LinnDrum_ht": ["LinnDrum/linndrum-ht/Tom H-01.wav", "LinnDrum/linndrum-ht/Tom H-02.wav"],
-  "LinnDrum_lt": ["LinnDrum/linndrum-lt/Tom L-01.wav", "LinnDrum/linndrum-lt/Tom L-02.wav"],
+  "LinnDrum_ht": [
+    "LinnDrum/linndrum-ht/Tom H-01.wav",
+    "LinnDrum/linndrum-ht/Tom H-02.wav"
+  ],
+  "LinnDrum_lt": [
+    "LinnDrum/linndrum-lt/Tom L-01.wav",
+    "LinnDrum/linndrum-lt/Tom L-02.wav"
+  ],
   "LinnDrum_mt": ["LinnDrum/linndrum-mt/Tom M-01.wav"],
   "LinnDrum_oh": ["LinnDrum/linndrum-oh/Hat Open.wav"],
   "LinnDrum_perc": [
@@ -637,13 +753,22 @@
   "LinnLM2_cb": ["LinnLM2/linnlm2-cb/LM-2_COWBELL_1_TL.wav"],
   "LinnLM2_cp": ["LinnLM2/linnlm2-cp/LM-2_CLAP_1_TL.wav"],
   "LinnLM2_cr": ["LinnLM2/linnlm2-cr/LM-2_CRASH_1_TL.wav"],
-  "LinnLM2_hh": ["LinnLM2/linnlm2-hh/LM-2_HH_1_TL.wav", "LinnLM2/linnlm2-hh/LM-2_HH_2_TL.wav"],
+  "LinnLM2_hh": [
+    "LinnLM2/linnlm2-hh/LM-2_HH_1_TL.wav",
+    "LinnLM2/linnlm2-hh/LM-2_HH_2_TL.wav"
+  ],
   "LinnLM2_ht": ["LinnLM2/linnlm2-ht/LM-2_TOM_1_TL.wav"],
   "LinnLM2_lt": ["LinnLM2/linnlm2-lt/LM-2_TOM_3_TL.wav"],
   "LinnLM2_mt": ["LinnLM2/linnlm2-mt/LM-2_TOM_2_TL.wav"],
-  "LinnLM2_oh": ["LinnLM2/linnlm2-oh/LM-2_OPEN_HH_2_TL.wav", "LinnLM2/linnlm2-oh/LM-2_OPEN_HH_TL.wav"],
+  "LinnLM2_oh": [
+    "LinnLM2/linnlm2-oh/LM-2_OPEN_HH_2_TL.wav",
+    "LinnLM2/linnlm2-oh/LM-2_OPEN_HH_TL.wav"
+  ],
   "LinnLM2_rd": ["LinnLM2/linnlm2-rd/LM-2_RIDE_1_TL.wav"],
-  "LinnLM2_rim": ["LinnLM2/linnlm2-rim/LM-2_RIMSHOT_1_TL.wav", "LinnLM2/linnlm2-rim/LM-2_RIMSHOT_2_TL.wav"],
+  "LinnLM2_rim": [
+    "LinnLM2/linnlm2-rim/LM-2_RIMSHOT_1_TL.wav",
+    "LinnLM2/linnlm2-rim/LM-2_RIMSHOT_2_TL.wav"
+  ],
   "LinnLM2_sd": [
     "LinnLM2/linnlm2-sd/LM-2_SD_1_TL.wav",
     "LinnLM2/linnlm2-sd/LM-2_SD_2_TL.wav",
@@ -759,25 +884,53 @@
     "RhythmAce/rhythmace-sd/Snaredrum-02.wav",
     "RhythmAce/rhythmace-sd/Snaredrum-03.wav"
   ],
-  "RolandCompurhythm1000_bd": ["RolandCompurhythm1000/rolandcompurhythm1000-bd/Bassdrum.wav"],
-  "RolandCompurhythm1000_cb": ["RolandCompurhythm1000/rolandcompurhythm1000-cb/Cowbell.wav"],
-  "RolandCompurhythm1000_cp": ["RolandCompurhythm1000/rolandcompurhythm1000-cp/Clap.wav"],
-  "RolandCompurhythm1000_cr": ["RolandCompurhythm1000/rolandcompurhythm1000-cr/Crash.wav"],
-  "RolandCompurhythm1000_hh": ["RolandCompurhythm1000/rolandcompurhythm1000-hh/Hat Closed.wav"],
-  "RolandCompurhythm1000_ht": ["RolandCompurhythm1000/rolandcompurhythm1000-ht/Tom H.wav"],
-  "RolandCompurhythm1000_lt": ["RolandCompurhythm1000/rolandcompurhythm1000-lt/Tom L.wav"],
-  "RolandCompurhythm1000_mt": ["RolandCompurhythm1000/rolandcompurhythm1000-mt/Tom M.wav"],
-  "RolandCompurhythm1000_oh": ["RolandCompurhythm1000/rolandcompurhythm1000-oh/Hat Open.wav"],
+  "RolandCompurhythm1000_bd": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-bd/Bassdrum.wav"
+  ],
+  "RolandCompurhythm1000_cb": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-cb/Cowbell.wav"
+  ],
+  "RolandCompurhythm1000_cp": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-cp/Clap.wav"
+  ],
+  "RolandCompurhythm1000_cr": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-cr/Crash.wav"
+  ],
+  "RolandCompurhythm1000_hh": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-hh/Hat Closed.wav"
+  ],
+  "RolandCompurhythm1000_ht": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-ht/Tom H.wav"
+  ],
+  "RolandCompurhythm1000_lt": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-lt/Tom L.wav"
+  ],
+  "RolandCompurhythm1000_mt": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-mt/Tom M.wav"
+  ],
+  "RolandCompurhythm1000_oh": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-oh/Hat Open.wav"
+  ],
   "RolandCompurhythm1000_perc": [
     "RolandCompurhythm1000/rolandcompurhythm1000-perc/Conga H.wav",
     "RolandCompurhythm1000/rolandcompurhythm1000-perc/Conga L.wav",
     "RolandCompurhythm1000/rolandcompurhythm1000-perc/Timbale.wav"
   ],
-  "RolandCompurhythm1000_rd": ["RolandCompurhythm1000/rolandcompurhythm1000-rd/Ride.wav"],
-  "RolandCompurhythm1000_rim": ["RolandCompurhythm1000/rolandcompurhythm1000-rim/Rimshot.wav"],
-  "RolandCompurhythm1000_sd": ["RolandCompurhythm1000/rolandcompurhythm1000-sd/Snaredrum.wav"],
-  "RolandCompurhythm78_bd": ["RolandCompurhythm78/rolandcompurhythm78-bd/Bassdrum.wav"],
-  "RolandCompurhythm78_cb": ["RolandCompurhythm78/rolandcompurhythm78-cb/Cowbell.wav"],
+  "RolandCompurhythm1000_rd": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-rd/Ride.wav"
+  ],
+  "RolandCompurhythm1000_rim": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-rim/Rimshot.wav"
+  ],
+  "RolandCompurhythm1000_sd": [
+    "RolandCompurhythm1000/rolandcompurhythm1000-sd/Snaredrum.wav"
+  ],
+  "RolandCompurhythm78_bd": [
+    "RolandCompurhythm78/rolandcompurhythm78-bd/Bassdrum.wav"
+  ],
+  "RolandCompurhythm78_cb": [
+    "RolandCompurhythm78/rolandcompurhythm78-cb/Cowbell.wav"
+  ],
   "RolandCompurhythm78_hh": [
     "RolandCompurhythm78/rolandcompurhythm78-hh/Hat Closed-01.wav",
     "RolandCompurhythm78/rolandcompurhythm78-hh/Hat Closed-02.wav"
@@ -802,29 +955,61 @@
     "RolandCompurhythm78/rolandcompurhythm78-perc/Woodblock-03.wav",
     "RolandCompurhythm78/rolandcompurhythm78-perc/Woodblock-04.wav"
   ],
-  "RolandCompurhythm78_sd": ["RolandCompurhythm78/rolandcompurhythm78-sd/Snaredrum.wav"],
-  "RolandCompurhythm78_tb": ["RolandCompurhythm78/rolandcompurhythm78-tb/Tambourine.wav"],
-  "RolandCompurhythm8000_bd": ["RolandCompurhythm8000/rolandcompurhythm8000-bd/Bassdrum.wav"],
-  "RolandCompurhythm8000_cb": ["RolandCompurhythm8000/rolandcompurhythm8000-cb/Cowbell.wav"],
-  "RolandCompurhythm8000_cp": ["RolandCompurhythm8000/rolandcompurhythm8000-cp/Clap.wav"],
-  "RolandCompurhythm8000_cr": ["RolandCompurhythm8000/rolandcompurhythm8000-cr/Cymball.wav"],
-  "RolandCompurhythm8000_hh": ["RolandCompurhythm8000/rolandcompurhythm8000-hh/Hat Closed.wav"],
-  "RolandCompurhythm8000_ht": ["RolandCompurhythm8000/rolandcompurhythm8000-ht/Tom H.wav"],
-  "RolandCompurhythm8000_lt": ["RolandCompurhythm8000/rolandcompurhythm8000-lt/Tom L.wav"],
-  "RolandCompurhythm8000_mt": ["RolandCompurhythm8000/rolandcompurhythm8000-mt/Tom M.wav"],
-  "RolandCompurhythm8000_oh": ["RolandCompurhythm8000/rolandcompurhythm8000-oh/Hat Open.wav"],
+  "RolandCompurhythm78_sd": [
+    "RolandCompurhythm78/rolandcompurhythm78-sd/Snaredrum.wav"
+  ],
+  "RolandCompurhythm78_tb": [
+    "RolandCompurhythm78/rolandcompurhythm78-tb/Tambourine.wav"
+  ],
+  "RolandCompurhythm8000_bd": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-bd/Bassdrum.wav"
+  ],
+  "RolandCompurhythm8000_cb": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-cb/Cowbell.wav"
+  ],
+  "RolandCompurhythm8000_cp": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-cp/Clap.wav"
+  ],
+  "RolandCompurhythm8000_cr": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-cr/Cymball.wav"
+  ],
+  "RolandCompurhythm8000_hh": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-hh/Hat Closed.wav"
+  ],
+  "RolandCompurhythm8000_ht": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-ht/Tom H.wav"
+  ],
+  "RolandCompurhythm8000_lt": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-lt/Tom L.wav"
+  ],
+  "RolandCompurhythm8000_mt": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-mt/Tom M.wav"
+  ],
+  "RolandCompurhythm8000_oh": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-oh/Hat Open.wav"
+  ],
   "RolandCompurhythm8000_perc": [
     "RolandCompurhythm8000/rolandcompurhythm8000-perc/Claves.wav",
     "RolandCompurhythm8000/rolandcompurhythm8000-perc/Cr8kmcng.wav"
   ],
-  "RolandCompurhythm8000_rim": ["RolandCompurhythm8000/rolandcompurhythm8000-rim/Rimshot.wav"],
-  "RolandCompurhythm8000_sd": ["RolandCompurhythm8000/rolandcompurhythm8000-sd/Snarderum.wav"],
+  "RolandCompurhythm8000_rim": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-rim/Rimshot.wav"
+  ],
+  "RolandCompurhythm8000_sd": [
+    "RolandCompurhythm8000/rolandcompurhythm8000-sd/Snarderum.wav"
+  ],
   "RolandD110_bd": ["RolandD110/rolandd110-bd/Bassdrum.wav"],
-  "RolandD110_cb": ["RolandD110/rolandd110-cb/Cowbell H.wav", "RolandD110/rolandd110-cb/Cowbell L.wav"],
+  "RolandD110_cb": [
+    "RolandD110/rolandd110-cb/Cowbell H.wav",
+    "RolandD110/rolandd110-cb/Cowbell L.wav"
+  ],
   "RolandD110_cr": ["RolandD110/rolandd110-cr/Crash.wav"],
   "RolandD110_hh": ["RolandD110/rolandd110-hh/Hat Closed.wav"],
   "RolandD110_lt": ["RolandD110/rolandd110-lt/Tom.wav"],
-  "RolandD110_oh": ["RolandD110/rolandd110-oh/Hat Open.wav", "RolandD110/rolandd110-oh/Hat Pedal.wav"],
+  "RolandD110_oh": [
+    "RolandD110/rolandd110-oh/Hat Open.wav",
+    "RolandD110/rolandd110-oh/Hat Pedal.wav"
+  ],
   "RolandD110_perc": [
     "RolandD110/rolandd110-perc/Bongo.wav",
     "RolandD110/rolandd110-perc/Conga.wav",
@@ -938,8 +1123,14 @@
     "RolandJD990/rolandjd990-misc/Vibes.wav",
     "RolandJD990/rolandjd990-misc/Xylo.wav"
   ],
-  "RolandJD990_mt": ["RolandJD990/rolandjd990-mt/Rim-tom2.wav", "RolandJD990/rolandjd990-mt/Rim-tom3.wav"],
-  "RolandJD990_oh": ["RolandJD990/rolandjd990-oh/Lite-ohh.wav", "RolandJD990/rolandjd990-oh/Ohh.wav"],
+  "RolandJD990_mt": [
+    "RolandJD990/rolandjd990-mt/Rim-tom2.wav",
+    "RolandJD990/rolandjd990-mt/Rim-tom3.wav"
+  ],
+  "RolandJD990_oh": [
+    "RolandJD990/rolandjd990-oh/Lite-ohh.wav",
+    "RolandJD990/rolandjd990-oh/Ohh.wav"
+  ],
   "RolandJD990_perc": [
     "RolandJD990/rolandjd990-perc/Agogo_bl.wav",
     "RolandJD990/rolandjd990-perc/Bottlhit.wav",
@@ -998,7 +1189,10 @@
     "RolandMC303/rolandmc303-bd/Jnglebd2.wav",
     "RolandMC303/rolandmc303-bd/Junglebd.wav"
   ],
-  "RolandMC303_cb": ["RolandMC303/rolandmc303-cb/78cowbel.wav", "RolandMC303/rolandmc303-cb/Cowbell.wav"],
+  "RolandMC303_cb": [
+    "RolandMC303/rolandmc303-cb/78cowbel.wav",
+    "RolandMC303/rolandmc303-cb/Cowbell.wav"
+  ],
   "RolandMC303_cp": [
     "RolandMC303/rolandmc303-cp/707clap.wav",
     "RolandMC303/rolandmc303-cp/Hardclap.wav",
@@ -1009,7 +1203,10 @@
     "RolandMC303/rolandmc303-cp/Realclap.wav",
     "RolandMC303/rolandmc303-cp/Shakecla.wav"
   ],
-  "RolandMC303_fx": ["RolandMC303/rolandmc303-fx/Hrtbeat.wav", "RolandMC303/rolandmc303-fx/Whitnoiz.wav"],
+  "RolandMC303_fx": [
+    "RolandMC303/rolandmc303-fx/Hrtbeat.wav",
+    "RolandMC303/rolandmc303-fx/Whitnoiz.wav"
+  ],
   "RolandMC303_hh": [
     "RolandMC303/rolandmc303-hh/606ch.wav",
     "RolandMC303/rolandmc303-hh/707ch.wav",
@@ -1098,7 +1295,10 @@
     "RolandMC303/rolandmc303-perc/Udo.wav",
     "RolandMC303/rolandmc303-perc/Vibrasla.wav"
   ],
-  "RolandMC303_rd": ["RolandMC303/rolandmc303-rd/Ridecym2.wav", "RolandMC303/rolandmc303-rd/Ridecymb.wav"],
+  "RolandMC303_rd": [
+    "RolandMC303/rolandmc303-rd/Ridecym2.wav",
+    "RolandMC303/rolandmc303-rd/Ridecymb.wav"
+  ],
   "RolandMC303_rim": [
     "RolandMC303/rolandmc303-rim/Rimsd1.wav",
     "RolandMC303/rolandmc303-rim/Rimsd2.wav",
@@ -1159,7 +1359,10 @@
   "RolandMT32_ht": ["RolandMT32/rolandmt32-ht/Tom H.wav"],
   "RolandMT32_lt": ["RolandMT32/rolandmt32-lt/Tom L.wav"],
   "RolandMT32_mt": ["RolandMT32/rolandmt32-mt/Tom M.wav"],
-  "RolandMT32_oh": ["RolandMT32/rolandmt32-oh/Hat Open-01.wav", "RolandMT32/rolandmt32-oh/Hat Open-02.wav"],
+  "RolandMT32_oh": [
+    "RolandMT32/rolandmt32-oh/Hat Open-01.wav",
+    "RolandMT32/rolandmt32-oh/Hat Open-02.wav"
+  ],
   "RolandMT32_perc": [
     "RolandMT32/rolandmt32-perc/Agogo H.wav",
     "RolandMT32/rolandmt32-perc/Agogo L.wav",
@@ -1177,8 +1380,14 @@
   ],
   "RolandMT32_rd": ["RolandMT32/rolandmt32-rd/Ride.wav"],
   "RolandMT32_rim": ["RolandMT32/rolandmt32-rim/RimShot.wav"],
-  "RolandMT32_sd": ["RolandMT32/rolandmt32-sd/Snaredrum-01.wav", "RolandMT32/rolandmt32-sd/Snaredrum-02.wav"],
-  "RolandMT32_sh": ["RolandMT32/rolandmt32-sh/Cabasa.wav", "RolandMT32/rolandmt32-sh/Maracas.wav"],
+  "RolandMT32_sd": [
+    "RolandMT32/rolandmt32-sd/Snaredrum-01.wav",
+    "RolandMT32/rolandmt32-sd/Snaredrum-02.wav"
+  ],
+  "RolandMT32_sh": [
+    "RolandMT32/rolandmt32-sh/Cabasa.wav",
+    "RolandMT32/rolandmt32-sh/Maracas.wav"
+  ],
   "RolandMT32_tb": ["RolandMT32/rolandmt32-tb/Tambourine.wav"],
   "RolandR8_bd": [
     "RolandR8/rolandr8-bd/Bassdrum-01.wav",
@@ -1192,7 +1401,10 @@
   "RolandR8_cb": ["RolandR8/rolandr8-cb/Cowbell.wav"],
   "RolandR8_cp": ["RolandR8/rolandr8-cp/Clap.wav"],
   "RolandR8_cr": ["RolandR8/rolandr8-cr/Crash.wav"],
-  "RolandR8_hh": ["RolandR8/rolandr8-hh/Hat Closed.wav", "RolandR8/rolandr8-hh/Hat Pedal.wav"],
+  "RolandR8_hh": [
+    "RolandR8/rolandr8-hh/Hat Closed.wav",
+    "RolandR8/rolandr8-hh/Hat Pedal.wav"
+  ],
   "RolandR8_ht": [
     "RolandR8/rolandr8-ht/Tom H-01.wav",
     "RolandR8/rolandr8-ht/Tom H-02.wav",
@@ -1222,8 +1434,14 @@
     "RolandR8/rolandr8-perc/Whistle.wav",
     "RolandR8/rolandr8-perc/Wood Block.wav"
   ],
-  "RolandR8_rd": ["RolandR8/rolandr8-rd/Ride-01.wav", "RolandR8/rolandr8-rd/Ride-02.wav"],
-  "RolandR8_rim": ["RolandR8/rolandr8-rim/Rimshot1.wav", "RolandR8/rolandr8-rim/Rimshot2.wav"],
+  "RolandR8_rd": [
+    "RolandR8/rolandr8-rd/Ride-01.wav",
+    "RolandR8/rolandr8-rd/Ride-02.wav"
+  ],
+  "RolandR8_rim": [
+    "RolandR8/rolandr8-rim/Rimshot1.wav",
+    "RolandR8/rolandr8-rim/Rimshot2.wav"
+  ],
   "RolandR8_sd": [
     "RolandR8/rolandr8-sd/Snaredrum-01.wav",
     "RolandR8/rolandr8-sd/Snaredrum-02.wav",
@@ -1238,7 +1456,10 @@
     "RolandR8/rolandr8-sd/Snaredrum-11.wav",
     "RolandR8/rolandr8-sd/Snaredrum-12.wav"
   ],
-  "RolandR8_sh": ["RolandR8/rolandr8-sh/Cabasa1.wav", "RolandR8/rolandr8-sh/Cabasa2.wav"],
+  "RolandR8_sh": [
+    "RolandR8/rolandr8-sh/Cabasa1.wav",
+    "RolandR8/rolandr8-sh/Cabasa2.wav"
+  ],
   "RolandR8_tb": ["RolandR8/rolandr8-tb/Tambourine.wav"],
   "RolandS50_bd": [
     "RolandS50/rolands50-bd/Bassdrum-01.wav",
@@ -1248,9 +1469,15 @@
   ],
   "RolandS50_cb": ["RolandS50/rolands50-cb/Cowbell.wav"],
   "RolandS50_cp": ["RolandS50/rolands50-cp/Clap.wav"],
-  "RolandS50_cr": ["RolandS50/rolands50-cr/China.wav", "RolandS50/rolands50-cr/Crash.wav"],
+  "RolandS50_cr": [
+    "RolandS50/rolands50-cr/China.wav",
+    "RolandS50/rolands50-cr/Crash.wav"
+  ],
   "RolandS50_ht": ["RolandS50/rolands50-ht/Tom-01.wav"],
-  "RolandS50_lt": ["RolandS50/rolands50-lt/Tom-03.wav", "RolandS50/rolands50-lt/Tom-04.wav"],
+  "RolandS50_lt": [
+    "RolandS50/rolands50-lt/Tom-03.wav",
+    "RolandS50/rolands50-lt/Tom-04.wav"
+  ],
   "RolandS50_misc": [
     "RolandS50/rolands50-misc/Cuica-01.wav",
     "RolandS50/rolands50-misc/Cuica-02.wav",
@@ -1289,7 +1516,10 @@
     "RolandS50/rolands50-sh/Maracas-01.wav",
     "RolandS50/rolands50-sh/Maracas-02.wav"
   ],
-  "RolandS50_tb": ["RolandS50/rolands50-tb/Tambourine-01.wav", "RolandS50/rolands50-tb/Tambourine-02.wav"],
+  "RolandS50_tb": [
+    "RolandS50/rolands50-tb/Tambourine-01.wav",
+    "RolandS50/rolands50-tb/Tambourine-02.wav"
+  ],
   "RolandSH09_bd": [
     "RolandSH09/rolandsh09-bd/Bassdrum-01.wav",
     "RolandSH09/rolandsh09-bd/Bassdrum-02.wav",
@@ -1410,7 +1640,10 @@
     "RolandSystem100/rolandsystem100-sd/Snaredrum-22.wav"
   ],
   "RolandTR505_bd": ["RolandTR505/rolandtr505-bd/Bassdrum.wav"],
-  "RolandTR505_cb": ["RolandTR505/rolandtr505-cb/Cowbell H.wav", "RolandTR505/rolandtr505-cb/Cowbell L.wav"],
+  "RolandTR505_cb": [
+    "RolandTR505/rolandtr505-cb/Cowbell H.wav",
+    "RolandTR505/rolandtr505-cb/Cowbell L.wav"
+  ],
   "RolandTR505_cp": ["RolandTR505/rolandtr505-cp/Clap.wav"],
   "RolandTR505_cr": ["RolandTR505/rolandtr505-cr/Crash.wav"],
   "RolandTR505_hh": ["RolandTR505/rolandtr505-hh/Hat Closed.wav"],
@@ -1433,14 +1666,29 @@
   "RolandTR606_lt": ["RolandTR606/rolandtr606-lt/Tom L.wav"],
   "RolandTR606_oh": ["RolandTR606/rolandtr606-oh/Hat Open.wav"],
   "RolandTR606_sd": ["RolandTR606/rolandtr606-sd/Snaredrum.wav"],
-  "RolandTR626_bd": ["RolandTR626/rolandtr626-bd/Bassdrum-01.wav", "RolandTR626/rolandtr626-bd/Bassdrum-02.wav"],
+  "RolandTR626_bd": [
+    "RolandTR626/rolandtr626-bd/Bassdrum-01.wav",
+    "RolandTR626/rolandtr626-bd/Bassdrum-02.wav"
+  ],
   "RolandTR626_cb": ["RolandTR626/rolandtr626-cb/Cowbell.wav"],
   "RolandTR626_cp": ["RolandTR626/rolandtr626-cp/Clap.wav"],
-  "RolandTR626_cr": ["RolandTR626/rolandtr626-cr/Crash.wav", "RolandTR626/rolandtr626-cr/zChina.wav"],
+  "RolandTR626_cr": [
+    "RolandTR626/rolandtr626-cr/Crash.wav",
+    "RolandTR626/rolandtr626-cr/zChina.wav"
+  ],
   "RolandTR626_hh": ["RolandTR626/rolandtr626-hh/Hat Closed.wav"],
-  "RolandTR626_ht": ["RolandTR626/rolandtr626-ht/Tom H-01.wav", "RolandTR626/rolandtr626-ht/Tom H-02.wav"],
-  "RolandTR626_lt": ["RolandTR626/rolandtr626-lt/Tom L-01.wav", "RolandTR626/rolandtr626-lt/Tom L-02.wav"],
-  "RolandTR626_mt": ["RolandTR626/rolandtr626-mt/Tom M-01.wav", "RolandTR626/rolandtr626-mt/Tom M-02.wav"],
+  "RolandTR626_ht": [
+    "RolandTR626/rolandtr626-ht/Tom H-01.wav",
+    "RolandTR626/rolandtr626-ht/Tom H-02.wav"
+  ],
+  "RolandTR626_lt": [
+    "RolandTR626/rolandtr626-lt/Tom L-01.wav",
+    "RolandTR626/rolandtr626-lt/Tom L-02.wav"
+  ],
+  "RolandTR626_mt": [
+    "RolandTR626/rolandtr626-mt/Tom M-01.wav",
+    "RolandTR626/rolandtr626-mt/Tom M-02.wav"
+  ],
   "RolandTR626_oh": ["RolandTR626/rolandtr626-oh/Hat Open.wav"],
   "RolandTR626_perc": [
     "RolandTR626/rolandtr626-perc/Agogo H.wav",
@@ -1452,7 +1700,10 @@
     "RolandTR626/rolandtr626-perc/Timbale H.wav",
     "RolandTR626/rolandtr626-perc/Timbale L.wav"
   ],
-  "RolandTR626_rd": ["RolandTR626/rolandtr626-rd/Ride-01.wav", "RolandTR626/rolandtr626-rd/Ride-02.wav"],
+  "RolandTR626_rd": [
+    "RolandTR626/rolandtr626-rd/Ride-01.wav",
+    "RolandTR626/rolandtr626-rd/Ride-02.wav"
+  ],
   "RolandTR626_rim": ["RolandTR626/rolandtr626-rim/Rimshot.wav"],
   "RolandTR626_sd": [
     "RolandTR626/rolandtr626-sd/Snaredrum-01.wav",
@@ -1461,7 +1712,10 @@
   ],
   "RolandTR626_sh": ["RolandTR626/rolandtr626-sh/Shaker.wav"],
   "RolandTR626_tb": ["RolandTR626/rolandtr626-tb/Tambourine.wav"],
-  "RolandTR707_bd": ["RolandTR707/rolandtr707-bd/Bassdrum-01.wav", "RolandTR707/rolandtr707-bd/Bassdrum-02.wav"],
+  "RolandTR707_bd": [
+    "RolandTR707/rolandtr707-bd/Bassdrum-01.wav",
+    "RolandTR707/rolandtr707-bd/Bassdrum-02.wav"
+  ],
   "RolandTR707_cb": ["RolandTR707/rolandtr707-cb/Cowbell.wav"],
   "RolandTR707_cp": ["RolandTR707/rolandtr707-cp/Clap.wav"],
   "RolandTR707_cr": ["RolandTR707/rolandtr707-cr/Crash.wav"],
@@ -1471,7 +1725,10 @@
   "RolandTR707_mt": ["RolandTR707/rolandtr707-mt/Tom M.wav"],
   "RolandTR707_oh": ["RolandTR707/rolandtr707-oh/Hat Open.wav"],
   "RolandTR707_rim": ["RolandTR707/rolandtr707-rim/Rimshot.wav"],
-  "RolandTR707_sd": ["RolandTR707/rolandtr707-sd/Snaredrum-01.wav", "RolandTR707/rolandtr707-sd/Snaredrum-02.wav"],
+  "RolandTR707_sd": [
+    "RolandTR707/rolandtr707-sd/Snaredrum-01.wav",
+    "RolandTR707/rolandtr707-sd/Snaredrum-02.wav"
+  ],
   "RolandTR707_tb": ["RolandTR707/rolandtr707-tb/Tambourine.wav"],
   "RolandTR727_perc": [
     "RolandTR727/rolandtr727-perc/Agogo H.wav",
@@ -1485,7 +1742,10 @@
     "RolandTR727/rolandtr727-perc/Timbale L.wav",
     "RolandTR727/rolandtr727-perc/Whistle.wav"
   ],
-  "RolandTR727_sh": ["RolandTR727/rolandtr727-sh/Cabasa.wav", "RolandTR727/rolandtr727-sh/Maracas.wav"],
+  "RolandTR727_sh": [
+    "RolandTR727/rolandtr727-sh/Cabasa.wav",
+    "RolandTR727/rolandtr727-sh/Maracas.wav"
+  ],
   "RolandTR808_bd": [
     "RolandTR808/rolandtr808-bd/BD0000.WAV",
     "RolandTR808/rolandtr808-bd/BD0010.WAV",
@@ -1513,7 +1773,10 @@
     "RolandTR808/rolandtr808-bd/BD7550.WAV",
     "RolandTR808/rolandtr808-bd/BD7575.WAV"
   ],
-  "RolandTR808_cb": ["RolandTR808/rolandtr808-cb/CB.WAV", "RolandTR808/rolandtr808-cb/Cowbell.wav"],
+  "RolandTR808_cb": [
+    "RolandTR808/rolandtr808-cb/CB.WAV",
+    "RolandTR808/rolandtr808-cb/Cowbell.wav"
+  ],
   "RolandTR808_cp": [
     "RolandTR808/rolandtr808-cp/cp0.wav",
     "RolandTR808/rolandtr808-cp/cp1.wav",
@@ -1623,7 +1886,10 @@
     "RolandTR808/rolandtr808-sd/SD7550.WAV",
     "RolandTR808/rolandtr808-sd/SD7575.WAV"
   ],
-  "RolandTR808_sh": ["RolandTR808/rolandtr808-sh/Cabasa.wav", "RolandTR808/rolandtr808-sh/MA.WAV"],
+  "RolandTR808_sh": [
+    "RolandTR808/rolandtr808-sh/Cabasa.wav",
+    "RolandTR808/rolandtr808-sh/MA.WAV"
+  ],
   "RolandTR909_bd": [
     "RolandTR909/rolandtr909-bd/Bassdrum-01.wav",
     "RolandTR909/rolandtr909-bd/Bassdrum-02.wav",
@@ -1727,38 +1993,89 @@
   ],
   "SakataDPM48_cp": ["SakataDPM48/sakatadpm48-cp/Clap.wav"],
   "SakataDPM48_cr": ["SakataDPM48/sakatadpm48-cr/Crash.wav"],
-  "SakataDPM48_hh": ["SakataDPM48/sakatadpm48-hh/Hat Closed-01.wav", "SakataDPM48/sakatadpm48-hh/Hat Closed-02.wav"],
+  "SakataDPM48_hh": [
+    "SakataDPM48/sakatadpm48-hh/Hat Closed-01.wav",
+    "SakataDPM48/sakatadpm48-hh/Hat Closed-02.wav"
+  ],
   "SakataDPM48_ht": ["SakataDPM48/sakatadpm48-ht/Tom-01.wav"],
-  "SakataDPM48_lt": ["SakataDPM48/sakatadpm48-lt/Tom-03.wav", "SakataDPM48/sakatadpm48-lt/Tom-04.wav"],
+  "SakataDPM48_lt": [
+    "SakataDPM48/sakatadpm48-lt/Tom-03.wav",
+    "SakataDPM48/sakatadpm48-lt/Tom-04.wav"
+  ],
   "SakataDPM48_mt": ["SakataDPM48/sakatadpm48-mt/Tom-02.wav"],
   "SakataDPM48_oh": ["SakataDPM48/sakatadpm48-oh/Hat Open.wav"],
-  "SakataDPM48_perc": ["SakataDPM48/sakatadpm48-perc/Agogo1.wav", "SakataDPM48/sakatadpm48-perc/Agogo2.wav"],
+  "SakataDPM48_perc": [
+    "SakataDPM48/sakatadpm48-perc/Agogo1.wav",
+    "SakataDPM48/sakatadpm48-perc/Agogo2.wav"
+  ],
   "SakataDPM48_rd": ["SakataDPM48/sakatadpm48-rd/Ride.wav"],
   "SakataDPM48_rim": ["SakataDPM48/sakatadpm48-rim/Rim.wav"],
-  "SakataDPM48_sd": ["SakataDPM48/sakatadpm48-sd/Snaredrum-01.wav", "SakataDPM48/sakatadpm48-sd/Snaredrum-02.wav"],
-  "SakataDPM48_sh": ["SakataDPM48/sakatadpm48-sh/Cabasa-01.wav", "SakataDPM48/sakatadpm48-sh/Cabasa-02.wav"],
-  "SequentialCircuitsDrumtracks_bd": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-bd/Bassdrum.wav"],
-  "SequentialCircuitsDrumtracks_cb": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-cb/Cowbell.wav"],
-  "SequentialCircuitsDrumtracks_cp": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-cp/Clap.wav"],
-  "SequentialCircuitsDrumtracks_cr": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-cr/Crash.wav"],
-  "SequentialCircuitsDrumtracks_hh": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-hh/Hat Closed.wav"],
-  "SequentialCircuitsDrumtracks_ht": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-ht/Tom.wav"],
-  "SequentialCircuitsDrumtracks_oh": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-oh/Hat Open.wav"],
-  "SequentialCircuitsDrumtracks_rd": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-rd/Ride.wav"],
-  "SequentialCircuitsDrumtracks_rim": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-rim/Rim Shot.wav"],
-  "SequentialCircuitsDrumtracks_sd": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-sd/Snaredrum.wav"],
-  "SequentialCircuitsDrumtracks_sh": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-sh/Cabasa.wav"],
-  "SequentialCircuitsDrumtracks_tb": ["SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-tb/Tambourine.wav"],
-  "SequentialCircuitsTom_bd": ["SequentialCircuitsTom/sequentialcircuitstom-bd/Bassdrum.wav"],
-  "SequentialCircuitsTom_cp": ["SequentialCircuitsTom/sequentialcircuitstom-cp/Clap.wav"],
-  "SequentialCircuitsTom_cr": ["SequentialCircuitsTom/sequentialcircuitstom-cr/Crash.wav"],
-  "SequentialCircuitsTom_hh": ["SequentialCircuitsTom/sequentialcircuitstom-hh/Hat Closed.wav"],
+  "SakataDPM48_sd": [
+    "SakataDPM48/sakatadpm48-sd/Snaredrum-01.wav",
+    "SakataDPM48/sakatadpm48-sd/Snaredrum-02.wav"
+  ],
+  "SakataDPM48_sh": [
+    "SakataDPM48/sakatadpm48-sh/Cabasa-01.wav",
+    "SakataDPM48/sakatadpm48-sh/Cabasa-02.wav"
+  ],
+  "SequentialCircuitsDrumtracks_bd": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-bd/Bassdrum.wav"
+  ],
+  "SequentialCircuitsDrumtracks_cb": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-cb/Cowbell.wav"
+  ],
+  "SequentialCircuitsDrumtracks_cp": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-cp/Clap.wav"
+  ],
+  "SequentialCircuitsDrumtracks_cr": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-cr/Crash.wav"
+  ],
+  "SequentialCircuitsDrumtracks_hh": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-hh/Hat Closed.wav"
+  ],
+  "SequentialCircuitsDrumtracks_ht": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-ht/Tom.wav"
+  ],
+  "SequentialCircuitsDrumtracks_oh": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-oh/Hat Open.wav"
+  ],
+  "SequentialCircuitsDrumtracks_rd": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-rd/Ride.wav"
+  ],
+  "SequentialCircuitsDrumtracks_rim": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-rim/Rim Shot.wav"
+  ],
+  "SequentialCircuitsDrumtracks_sd": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-sd/Snaredrum.wav"
+  ],
+  "SequentialCircuitsDrumtracks_sh": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-sh/Cabasa.wav"
+  ],
+  "SequentialCircuitsDrumtracks_tb": [
+    "SequentialCircuitsDrumtracks/sequentialcircuitsdrumtracks-tb/Tambourine.wav"
+  ],
+  "SequentialCircuitsTom_bd": [
+    "SequentialCircuitsTom/sequentialcircuitstom-bd/Bassdrum.wav"
+  ],
+  "SequentialCircuitsTom_cp": [
+    "SequentialCircuitsTom/sequentialcircuitstom-cp/Clap.wav"
+  ],
+  "SequentialCircuitsTom_cr": [
+    "SequentialCircuitsTom/sequentialcircuitstom-cr/Crash.wav"
+  ],
+  "SequentialCircuitsTom_hh": [
+    "SequentialCircuitsTom/sequentialcircuitstom-hh/Hat Closed.wav"
+  ],
   "SequentialCircuitsTom_ht": [
     "SequentialCircuitsTom/sequentialcircuitstom-ht/Tom-01.wav",
     "SequentialCircuitsTom/sequentialcircuitstom-ht/Tom-02.wav"
   ],
-  "SequentialCircuitsTom_oh": ["SequentialCircuitsTom/sequentialcircuitstom-oh/Hat Open.wav"],
-  "SequentialCircuitsTom_sd": ["SequentialCircuitsTom/sequentialcircuitstom-sd/Snaredrum.wav"],
+  "SequentialCircuitsTom_oh": [
+    "SequentialCircuitsTom/sequentialcircuitstom-oh/Hat Open.wav"
+  ],
+  "SequentialCircuitsTom_sd": [
+    "SequentialCircuitsTom/sequentialcircuitstom-sd/Snaredrum.wav"
+  ],
   "SergeModular_bd": ["SergeModular/sergemodular-bd/Bassdrum.wav"],
   "SergeModular_misc": ["SergeModular/sergemodular-misc/Clink.wav"],
   "SergeModular_perc": [
@@ -1840,7 +2157,10 @@
     "SimmonsSDS5/simmonssds5-mt/Tom-12.wav",
     "SimmonsSDS5/simmonssds5-mt/Tom-16.wav"
   ],
-  "SimmonsSDS5_oh": ["SimmonsSDS5/simmonssds5-oh/Hat Open-01.wav", "SimmonsSDS5/simmonssds5-oh/Hat Open-02.wav"],
+  "SimmonsSDS5_oh": [
+    "SimmonsSDS5/simmonssds5-oh/Hat Open-01.wav",
+    "SimmonsSDS5/simmonssds5-oh/Hat Open-02.wav"
+  ],
   "SimmonsSDS5_rim": [
     "SimmonsSDS5/simmonssds5-rim/Rimshot-01.wav",
     "SimmonsSDS5/simmonssds5-rim/Rimshot-02.wav",
@@ -1881,10 +2201,18 @@
     "SoundmastersR88/soundmastersr88-sd/Snare-1.wav",
     "SoundmastersR88/soundmastersr88-sd/Snare-2.wav"
   ],
-  "UnivoxMicroRhythmer12_bd": ["UnivoxMicroRhythmer12/univoxmicrorhythmer12-bd/Bassdrum.wav"],
-  "UnivoxMicroRhythmer12_hh": ["UnivoxMicroRhythmer12/univoxmicrorhythmer12-hh/Closed Hat.wav"],
-  "UnivoxMicroRhythmer12_oh": ["UnivoxMicroRhythmer12/univoxmicrorhythmer12-oh/Open Hat.wav"],
-  "UnivoxMicroRhythmer12_sd": ["UnivoxMicroRhythmer12/univoxmicrorhythmer12-sd/Snaredrum.wav"],
+  "UnivoxMicroRhythmer12_bd": [
+    "UnivoxMicroRhythmer12/univoxmicrorhythmer12-bd/Bassdrum.wav"
+  ],
+  "UnivoxMicroRhythmer12_hh": [
+    "UnivoxMicroRhythmer12/univoxmicrorhythmer12-hh/Closed Hat.wav"
+  ],
+  "UnivoxMicroRhythmer12_oh": [
+    "UnivoxMicroRhythmer12/univoxmicrorhythmer12-oh/Open Hat.wav"
+  ],
+  "UnivoxMicroRhythmer12_sd": [
+    "UnivoxMicroRhythmer12/univoxmicrorhythmer12-sd/Snaredrum.wav"
+  ],
   "ViscoSpaceDrum_bd": [
     "ViscoSpaceDrum/viscospacedrum-bd/Bassdrum-01.wav",
     "ViscoSpaceDrum/viscospacedrum-bd/Bassdrum-02.wav",
@@ -1949,13 +2277,28 @@
     "XdrumLM8953/xdrumlm8953-bd/zphil-drm.wav"
   ],
   "XdrumLM8953_cr": ["XdrumLM8953/xdrumlm8953-cr/Crash.wav"],
-  "XdrumLM8953_hh": ["XdrumLM8953/xdrumlm8953-hh/Hat Closed.wav", "XdrumLM8953/xdrumlm8953-hh/Hat Pedal.wav"],
-  "XdrumLM8953_ht": ["XdrumLM8953/xdrumlm8953-ht/Tom-01.wav", "XdrumLM8953/xdrumlm8953-ht/Tom-02.wav"],
-  "XdrumLM8953_lt": ["XdrumLM8953/xdrumlm8953-lt/Tom-05.wav", "XdrumLM8953/xdrumlm8953-lt/Tom-06.wav"],
-  "XdrumLM8953_mt": ["XdrumLM8953/xdrumlm8953-mt/Tom-03.wav", "XdrumLM8953/xdrumlm8953-mt/Tom-04.wav"],
+  "XdrumLM8953_hh": [
+    "XdrumLM8953/xdrumlm8953-hh/Hat Closed.wav",
+    "XdrumLM8953/xdrumlm8953-hh/Hat Pedal.wav"
+  ],
+  "XdrumLM8953_ht": [
+    "XdrumLM8953/xdrumlm8953-ht/Tom-01.wav",
+    "XdrumLM8953/xdrumlm8953-ht/Tom-02.wav"
+  ],
+  "XdrumLM8953_lt": [
+    "XdrumLM8953/xdrumlm8953-lt/Tom-05.wav",
+    "XdrumLM8953/xdrumlm8953-lt/Tom-06.wav"
+  ],
+  "XdrumLM8953_mt": [
+    "XdrumLM8953/xdrumlm8953-mt/Tom-03.wav",
+    "XdrumLM8953/xdrumlm8953-mt/Tom-04.wav"
+  ],
   "XdrumLM8953_oh": ["XdrumLM8953/xdrumlm8953-oh/Hat Open.wav"],
   "XdrumLM8953_rd": ["XdrumLM8953/xdrumlm8953-rd/Ride.wav"],
-  "XdrumLM8953_rim": ["XdrumLM8953/xdrumlm8953-rim/Rim Shot-01.wav", "XdrumLM8953/xdrumlm8953-rim/Rim Shot-02.wav"],
+  "XdrumLM8953_rim": [
+    "XdrumLM8953/xdrumlm8953-rim/Rim Shot-01.wav",
+    "XdrumLM8953/xdrumlm8953-rim/Rim Shot-02.wav"
+  ],
   "XdrumLM8953_sd": [
     "XdrumLM8953/xdrumlm8953-sd/Snaredrum-01.wav",
     "XdrumLM8953/xdrumlm8953-sd/Snaredrum-02.wav",
@@ -2077,7 +2420,10 @@
     "YamahaRM50/yamaharm50-cb/FX_027.wav",
     "YamahaRM50/yamaharm50-cb/FX_061.wav"
   ],
-  "YamahaRM50_cp": ["YamahaRM50/yamaharm50-cp/FX_059.wav", "YamahaRM50/yamaharm50-cp/FX_060.wav"],
+  "YamahaRM50_cp": [
+    "YamahaRM50/yamaharm50-cp/FX_059.wav",
+    "YamahaRM50/yamaharm50-cp/FX_060.wav"
+  ],
   "YamahaRM50_cr": [
     "YamahaRM50/yamaharm50-cr/CYMBAL_043.wav",
     "YamahaRM50/yamaharm50-cr/CYMBAL_044.wav",
@@ -2485,7 +2831,10 @@
   "YamahaRX21_mt": ["YamahaRX21/yamaharx21-mt/Tom M.wav"],
   "YamahaRX21_oh": ["YamahaRX21/yamaharx21-oh/Open hat.wav"],
   "YamahaRX21_sd": ["YamahaRX21/yamaharx21-sd/Snaredrum.wav"],
-  "YamahaRX5_bd": ["YamahaRX5/yamaharx5-bd/Bassdrum-02.wav", "YamahaRX5/yamaharx5-bd/Bassdrum.wav"],
+  "YamahaRX5_bd": [
+    "YamahaRX5/yamaharx5-bd/Bassdrum-02.wav",
+    "YamahaRX5/yamaharx5-bd/Bassdrum.wav"
+  ],
   "YamahaRX5_cb": ["YamahaRX5/yamaharx5-cb/Cowbell.wav"],
   "YamahaRX5_fx": ["YamahaRX5/yamaharx5-fx/SFX.wav"],
   "YamahaRX5_hh": ["YamahaRX5/yamaharx5-hh/Hat Closed.wav"],
@@ -2514,9 +2863,15 @@
     "YamahaRY30/yamahary30-bd/Bassdrum-12.wav",
     "YamahaRY30/yamahary30-bd/Bassdrum-13.wav"
   ],
-  "YamahaRY30_cb": ["YamahaRY30/yamahary30-cb/Cowbell-01.wav", "YamahaRY30/yamahary30-cb/Cowbell-02.wav"],
+  "YamahaRY30_cb": [
+    "YamahaRY30/yamahary30-cb/Cowbell-01.wav",
+    "YamahaRY30/yamahary30-cb/Cowbell-02.wav"
+  ],
   "YamahaRY30_cp": ["YamahaRY30/yamahary30-cp/Clap.wav"],
-  "YamahaRY30_cr": ["YamahaRY30/yamahary30-cr/Crash1.wav", "YamahaRY30/yamahary30-cr/zChina.wav"],
+  "YamahaRY30_cr": [
+    "YamahaRY30/yamahary30-cr/Crash1.wav",
+    "YamahaRY30/yamahary30-cr/zChina.wav"
+  ],
   "YamahaRY30_hh": [
     "YamahaRY30/yamahary30-hh/Hat Closed-01.wav",
     "YamahaRY30/yamahary30-hh/Hat Closed-02.wav",
@@ -2543,7 +2898,10 @@
     "YamahaRY30/yamahary30-misc/Snap.wav",
     "YamahaRY30/yamahary30-misc/String.wav"
   ],
-  "YamahaRY30_mt": ["YamahaRY30/yamahary30-mt/Tom M-03.wav", "YamahaRY30/yamahary30-mt/Tom-04.wav"],
+  "YamahaRY30_mt": [
+    "YamahaRY30/yamahary30-mt/Tom M-03.wav",
+    "YamahaRY30/yamahary30-mt/Tom-04.wav"
+  ],
   "YamahaRY30_oh": [
     "YamahaRY30/yamahary30-oh/Hat Open-01.wav",
     "YamahaRY30/yamahary30-oh/Hat Open-02.wav",
@@ -2570,7 +2928,10 @@
     "YamahaRY30/yamahary30-rd/Ride-02.wav",
     "YamahaRY30/yamahary30-rd/Ride-03.wav"
   ],
-  "YamahaRY30_rim": ["YamahaRY30/yamahary30-rim/Rimshot1.wav", "YamahaRY30/yamahary30-rim/Rimshot2.wav"],
+  "YamahaRY30_rim": [
+    "YamahaRY30/yamahary30-rim/Rimshot1.wav",
+    "YamahaRY30/yamahary30-rim/Rimshot2.wav"
+  ],
   "YamahaRY30_sd": [
     "YamahaRY30/yamahary30-sd/Snare1.wav",
     "YamahaRY30/yamahary30-sd/Snare10.wav",
@@ -2594,7 +2955,10 @@
     "YamahaRY30/yamahary30-sd/Snare8.wav",
     "YamahaRY30/yamahary30-sd/Snare9.wav"
   ],
-  "YamahaRY30_sh": ["YamahaRY30/yamahary30-sh/Cabasa-01.wav", "YamahaRY30/yamahary30-sh/Cabasa-02.wav"],
+  "YamahaRY30_sh": [
+    "YamahaRY30/yamahary30-sh/Cabasa-01.wav",
+    "YamahaRY30/yamahary30-sh/Cabasa-02.wav"
+  ],
   "YamahaRY30_tb": ["YamahaRY30/yamahary30-tb/Tamb.wav"],
   "YamahaTG33_bd": [
     "YamahaTG33/yamahatg33-bd/Bassdrum-01.wav",
@@ -2614,8 +2978,14 @@
     "YamahaTG33/yamahatg33-cr/zCrash Reverse.wav"
   ],
   "YamahaTG33_fx": ["YamahaTG33/yamahatg33-fx/SFX-01.wav"],
-  "YamahaTG33_ht": ["YamahaTG33/yamahatg33-ht/Tom-04.wav", "YamahaTG33/yamahatg33-ht/Tom-06.wav"],
-  "YamahaTG33_lt": ["YamahaTG33/yamahatg33-lt/Tom-01.wav", "YamahaTG33/yamahatg33-lt/Tom-03.wav"],
+  "YamahaTG33_ht": [
+    "YamahaTG33/yamahatg33-ht/Tom-04.wav",
+    "YamahaTG33/yamahatg33-ht/Tom-06.wav"
+  ],
+  "YamahaTG33_lt": [
+    "YamahaTG33/yamahatg33-lt/Tom-01.wav",
+    "YamahaTG33/yamahatg33-lt/Tom-03.wav"
+  ],
   "YamahaTG33_misc": [
     "YamahaTG33/yamahatg33-misc/Flute.wav",
     "YamahaTG33/yamahatg33-misc/Glass-01.wav",
@@ -2628,7 +2998,10 @@
     "YamahaTG33/yamahatg33-misc/SFX-07.wav",
     "YamahaTG33/yamahatg33-misc/SFX-08.wav"
   ],
-  "YamahaTG33_mt": ["YamahaTG33/yamahatg33-mt/Tom-07.wav", "YamahaTG33/yamahatg33-mt/zTom-02.wav"],
+  "YamahaTG33_mt": [
+    "YamahaTG33/yamahatg33-mt/Tom-07.wav",
+    "YamahaTG33/yamahatg33-mt/zTom-02.wav"
+  ],
   "YamahaTG33_oh": ["YamahaTG33/yamahatg33-oh/Hat Open.wav"],
   "YamahaTG33_perc": [
     "YamahaTG33/yamahatg33-perc/Bongo-01.wav",
@@ -2644,7 +3017,10 @@
     "YamahaTG33/yamahatg33-perc/Whistle-02.wav",
     "YamahaTG33/yamahatg33-perc/Woodblock.wav"
   ],
-  "YamahaTG33_rd": ["YamahaTG33/yamahatg33-rd/Ride-01.wav", "YamahaTG33/yamahatg33-rd/Ride-02.wav"],
+  "YamahaTG33_rd": [
+    "YamahaTG33/yamahatg33-rd/Ride-01.wav",
+    "YamahaTG33/yamahatg33-rd/Ride-02.wav"
+  ],
   "YamahaTG33_rim": ["YamahaTG33/yamahatg33-rim/Rimshot.wav"],
   "YamahaTG33_sd": [
     "YamahaTG33/yamahatg33-sd/Snaredrum-01.wav",
